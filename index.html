@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>anything but coffee — ABC Mainz</title>
+  <meta name="description" content="anything but coffee — Acai Bowls, Bagels, Smoothies & Kuchen in Mainz. Vegan & glutenfrei. Mi–Sa 10–17 Uhr, So 10–14 Uhr. Boppstraße 7." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+<style id="wm-style">
+#wm-overlay{position:fixed;inset:0;z-index:99998;pointer-events:none;overflow:hidden;}
+#wm-overlay::before{
+  content:"RASHID ALI · rashid.ali8266@gmail.com · DEMO ONLY · NOT FOR PRODUCTION · RASHID ALI · rashid.ali8266@gmail.com · DEMO ONLY · NOT FOR PRODUCTION · RASHID ALI · rashid.ali8266@gmail.com · DEMO ONLY · NOT FOR PRODUCTION · RASHID ALI · rashid.ali8266@gmail.com · DEMO ONLY · NOT FOR PRODUCTION · RASHID ALI · rashid.ali8266@gmail.com · DEMO ONLY · NOT FOR PRODUCTION · RASHID ALI · rashid.ali8266@gmail.com · DEMO ONLY · NOT FOR PRODUCTION ·";
+  position:absolute;inset:-50%;
+  width:200%;height:200%;
+  display:flex;flex-wrap:wrap;align-content:flex-start;
+  font-family:monospace;font-size:13px;font-weight:600;
+  color:rgba(255, 246, 246, 0.06);
+  letter-spacing:0.08em;word-spacing:0.5em;
+  line-height:2.8;
+  transform:rotate(-35deg);
+  white-space:pre-wrap;word-break:break-all;
+  padding:2rem;
+}
+.wm-section-stamp{
+  display:block;width:100%;
+  text-align:center;
+  font-family:monospace;font-size:10px;font-weight:600;
+  letter-spacing:0.18em;text-transform:uppercase;
+  color:rgba(128,128,128,0.18);
+  padding:6px 0;
+  user-select:none;pointer-events:none;
+  overflow:hidden;white-space:nowrap;
+}
+</style>
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">
+      <img src="logo.png" alt="ABC" />
+      <span>anything but coffee</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">Über ABC</a></li>
+      <li><a href="#menu">Was wir machen</a></li>
+      <li><a href="#hours">Zeiten</a></li>
+      <li><a href="#gallery">Galerie</a></li>
+      <li><a href="#contact">Finden</a></li>
+      <li><a href="https://www.instagram.com/anything_but_coffee/" target="_blank" rel="noopener" class="nav-cta">↗ Instagram</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <!-- giant ghost letters -->
+    <div class="hero-ghost" aria-hidden="true">ABC</div>
+
+    <div class="hero-content container">
+      <div class="hero-top">
+        <p class="hero-loc">Boppstraße 7 · Mainz Neustadt</p>
+        <div class="hero-logo-wrap">
+          <img src="logo.png" alt="anything but coffee Logo" class="hero-logo" />
+        </div>
+      </div>
+      <div class="hero-main">
+        <h1 class="hero-h1">
+          <span class="h1-any">any</span><span class="h1-thing">thing</span>
+          <br />
+          <span class="h1-but">but</span>
+          <span class="h1-coffee">coffee</span>
+        </h1>
+        <div class="hero-side">
+          <p class="hero-desc">Acai Bowls · Bagels · Smoothies · Kuchen — frisch, vegan-freundlich, hausgemacht. Seit 2019 in Mainz.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn-hero-main">Was wir machen</a>
+            <a href="#hours" class="btn-hero-ghost">Mi–Sa 10–17 · So 10–14</a>
+          </div>
+          <div class="hero-chips">
+            <span>🌱 Vegan</span>
+            <span>🌾 Glutenfrei</span>
+            <span>🥛 Oatly</span>
+            <span>★ 4.6</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- bottom bar -->
+    <div class="hero-bar">
+      <span>Acai Bowl</span>
+      <span class="hb-sep">·</span>
+      <span>Harissa Bagel</span>
+      <span class="hb-sep">·</span>
+      <span>French Toast</span>
+      <span class="hb-sep">·</span>
+      <span>Matcha Latte</span>
+      <span class="hb-sep">·</span>
+      <span>Cupcakes</span>
+      <span class="hb-sep">·</span>
+      <span>Smoothie Bowl</span>
+      <span class="hb-sep">·</span>
+      <span>Porridge</span>
+    </div>
+  </section>
+  <span class="wm-section-stamp">© rashid ali · rashid.ali8266@gmail.com · demo only · not for production use · © rashid ali · rashid.ali8266@gmail.com ·<br>· demo only · not for production use ·</span>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="container">
+
+      <div class="about-header reveal">
+        <div class="about-label">— Über uns</div>
+        <h2 class="about-h2">Klein.<br />Cozy.<br /><span class="teal">Echt.</span></h2>
+      </div>
+
+      <div class="about-body">
+        <div class="about-text reveal">
+          <p class="about-big">Das gemütlichste kleine Café in der Mainzer Neustadt. Inhaberin Yvonne und ihr Team stehen täglich für euch in der Küche.</p>
+          <p>Frische Blumen, bequeme Stühle, ein Vintage-Interieur das man sofort liebt — und eine Speisekarte, die für sich spricht. Vegan & glutenfrei ist bei uns kein Trend, sondern gelebter Alltag. Alles wird hausgemacht frisch zubereitet.</p>
+          <div class="about-tags">
+            <span>🌱 Vegan-freundlich</span>
+            <span>🌾 Glutenfrei möglich</span>
+            <span>🥛 Oatly Barista</span>
+            <span>🌸 Vintage Interieur</span>
+            <span>🎂 Geburtstage willkommen</span>
+          </div>
+        </div>
+        <div class="about-numbers reveal">
+          <div class="an-row">
+            <span class="an-num">4.6</span>
+            <span class="an-lbl">Google<br />Rating</span>
+          </div>
+          <div class="an-divider"></div>
+          <div class="an-row">
+            <span class="an-num">205<sup>+</sup></span>
+            <span class="an-lbl">Be­wer­tungen</span>
+          </div>
+          <div class="an-divider"></div>
+          <div class="an-row">
+            <span class="an-num">2019</span>
+            <span class="an-lbl">seit<br />in Mainz</span>
+          </div>
+        </div>
+      </div>
+
+      <blockquote class="about-quote reveal">
+        <span class="aq-mark">"</span>
+        <p>This is hands down my favorite cafe in Mainz! Super cozy, the owner is incredibly friendly. I love the smoothie bowls, oat meal, and bagels! I'd give 6 stars if I could.</p>
+        <footer>Restaurant Guru · ★★★★★</footer>
+      </blockquote>
+
+    </div>
+  </section>
+  <span class="wm-section-stamp">© rashid ali · rashid.ali8266@gmail.com · demo only · not for production use · © rashid ali · rashid.ali8266@gmail.com · demo only · not for production use ·</span>
+
+  <!-- ── MENU ── -->
+  <section class="menu" id="menu">
+    <div class="menu-teal-strip">
+      <div class="container">
+        <h2 class="menu-strip-h2">Was wir<br /><span>machen.</span></h2>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="menu-mosaic">
+
+        <div class="mm-card mm-hero reveal">
+          <div class="mmc-emoji">🫐</div>
+          <h3>Acai Bowl</h3>
+          <p>Tiefgefrorenes Acai, Banane, Beeren — getoppt mit Granola, frischen Früchten & Kokosflocken.</p>
+          <span class="mmc-tag vegan">Vegan</span>
+          <span class="mmc-price">ab 8,90 €</span>
+        </div>
+
+        <div class="mm-card reveal">
+          <div class="mmc-emoji">🍓</div>
+          <h3>Smoothie Bowl</h3>
+          <p>Saisonal wechselnd. Fruchtig, bunt, nährstoffreich.</p>
+          <span class="mmc-tag vegan">Vegan</span>
+          <span class="mmc-price">ab 8,50 €</span>
+        </div>
+
+        <div class="mm-card mm-teal reveal">
+          <div class="mmc-emoji">🥯</div>
+          <h3>Harissa Bagel</h3>
+          <p>Hausgemachtes Harissa, Frischkäse, Rucola, Tomate. Der Signature-Bagel.</p>
+          <span class="mmc-tag hit">Bestseller</span>
+          <span class="mmc-price">ab 6,90 €</span>
+        </div>
+
+        <div class="mm-card reveal">
+          <div class="mmc-emoji">🥑</div>
+          <h3>Avocado Bagel</h3>
+          <p>Avocado, Zitrone, Chili, frische Kräuter. Auch vegan.</p>
+          <span class="mmc-tag vegan">Vegan möglich</span>
+          <span class="mmc-price">ab 7,50 €</span>
+        </div>
+
+        <div class="mm-card reveal">
+          <div class="mmc-emoji">🍞</div>
+          <h3>Hummus Bagel</h3>
+          <p>Hausgemachter Hummus, geröstete Paprika, Gurke.</p>
+          <span class="mmc-tag vegan">Vegan</span>
+          <span class="mmc-price">ab 6,50 €</span>
+        </div>
+
+        <div class="mm-card mm-dark reveal">
+          <div class="mmc-emoji">🍞</div>
+          <h3>French Toast</h3>
+          <p>Brioche, Ei, Zimt — mit Ahornsirup, Beeren & Sahne.</p>
+          <span class="mmc-tag hit">Beliebt</span>
+          <span class="mmc-price">ab 7,90 €</span>
+        </div>
+
+        <div class="mm-card reveal">
+          <div class="mmc-emoji">🥣</div>
+          <h3>Porridge</h3>
+          <p>Mit pflanzlicher Milch. Früchte, Nüsse, Honig.</p>
+          <span class="mmc-tag vegan">Vegan möglich</span>
+          <span class="mmc-price">ab 6,50 €</span>
+        </div>
+
+        <div class="mm-card reveal">
+          <div class="mmc-emoji">🧁</div>
+          <h3>Cupcakes & Kuchen</h3>
+          <p>Täglich frisch gebacken. Vegan, glutenfrei & klassisch.</p>
+          <span class="mmc-tag gf">Glutenfrei möglich</span>
+          <span class="mmc-price">ab 3,50 €</span>
+        </div>
+
+        <div class="mm-card mm-teal reveal">
+          <div class="mmc-emoji">☕</div>
+          <h3>Kaffee & Specials</h3>
+          <p>Cappuccino, Matcha Latte, Chai — Specials mit Mädchennamen.</p>
+          <span class="mmc-tag hit">Signature</span>
+          <span class="mmc-price">ab 3,50 €</span>
+        </div>
+
+        <div class="mm-card mm-teal reveal">
+          <div class="mmc-emoji">🥤</div>
+          <h3>Smoothies & Drinks</h3>
+          <p>Frisch gemixt. Saisonal. Täglich neue Ideen.</p>
+          <span class="mmc-tag vegan">Vegan</span>
+          <span class="mmc-price">ab 5,50 €</span>
+        </div>
+
+        <div class="mm-card reveal">
+          <div class="mmc-emoji">🫖</div>
+          <h3>Tee & Heiße Drinks</h3>
+          <p>Verschiedene Teesorten, Kakao und heiße Alternativen für jeden Geschmack.</p>
+          <span class="mmc-tag hit">Täglich</span>
+          <span class="mmc-price">ab 2,80 €</span>
+        </div>
+
+         <div class="mm-card mm-hero reveal">
+          <div class="mmc-emoji">🫐</div>
+          <h3>Acai Bowl</h3>
+          <p>Tiefgefrorenes Acai, Banane, Beeren — getoppt mit Granola, frischen Früchten & Kokosflocken.</p>
+          <span class="mmc-tag vegan">Vegan</span>
+          <span class="mmc-price">ab 8,90 €</span>
+        </div>
+
+      </div>
+      <p class="menu-note reveal">* Alles täglich frisch zubereitet. Angebot kann saisonal variieren.</p>
+    </div>
+  </section>
+
+  <span class="wm-section-stamp">© rashid ali · rashid.ali8266@gmail.com · demo only · not for production use · © rashid ali · rashid.ali8266@gmail.com · demo only · not for production use ·</span>
+
+  <!-- ── HOURS ── -->
+  <section class="hours" id="hours">
+    <div class="container">
+      <div class="hours-layout">
+
+        <div class="hours-left reveal">
+          <p class="hours-label">— Wann wir da sind</p>
+          <div class="hours-big">
+            <div class="hb-closed">Mo + Di<span>Ruhetag</span></div>
+            <div class="hb-open">Mi – Sa<span>10:00 – 17:00</span></div>
+            <div class="hb-sunday">So<span>10:00 – 14:00 ☀️</span></div>
+          </div>
+          <p class="hours-sub">Keine Reservierung nötig für kleine Gruppen. Für Geburtstage und Events einfach anrufen.</p>
+          <a href="tel:+4917624663879" class="btn-hours">📞 017624663879</a>
+        </div>
+
+        <div class="hours-right reveal">
+          <div class="hours-card">
+            <div class="hc-top">📍</div>
+            <h3>Boppstraße 7</h3>
+            <p>55118 Mainz<br />Neustadt</p>
+            <a href="https://maps.google.com/?q=anything+but+coffee+Boppstra%C3%9Fe+7+Mainz" target="_blank" rel="noopener" class="hc-link">In Maps öffnen ↗</a>
+          </div>
+          <div class="hours-card hc-ig">
+            <div class="hc-top">📸</div>
+            <h3>Instagram</h3>
+            <p>Tägliche Updates, Kuchenfotos & mehr.</p>
+            <a href="https://www.instagram.com/anything_but_coffee/" target="_blank" rel="noopener" class="hc-link">@anything_but_coffee ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <span class="wm-section-stamp">© rashid ali · rashid.ali8266@gmail.com · demo only · not for production use · © rashid ali · rashid.ali8266@gmail.com · demo only · not for production use ·</span>
+
+  <!-- ── GALLERY ── -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="gallery-head reveal">
+        <p class="hours-label">— So sieht's aus</p>
+        <h2 class="gallery-h2">Frisch.<br /><span class="teal">Bunt.</span><br />Ungestellt.</h2>
+        <a href="https://www.instagram.com/anything_but_coffee/" target="_blank" rel="noopener" class="gallery-ig-btn">Mehr auf Instagram ↗</a>
+      </div>
+      <div class="gallery-mosaic">
+        <div class="gm-item gm-a reveal">
+          <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?w=800&q=80&fit=crop" alt="Acai Bowl" loading="lazy" />
+          <span>Acai Bowl</span>
+        </div>
+        <div class="gm-item gm-b reveal">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80&fit=crop" alt="Cappuccino" loading="lazy" />
+          <span>Cappuccino</span>
+        </div>
+        <div class="gm-item gm-c reveal">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&q=80&fit=crop" alt="Matcha" loading="lazy" />
+          <span>Matcha Latte</span>
+        </div>
+        <div class="gm-item gm-d reveal">
+          <img src="https://unsplash.com/photos/a-dessert-on-a-plate-VTBchD1sqwE" alt="French Toast" loading="lazy" />
+          <span>French Toast</span>
+        </div>
+        <div class="gm-item gm-e reveal">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=600&q=80&fit=crop" alt="Brunch" loading="lazy" />
+          <span>Brunch</span>
+        </div>
+        <div class="gm-item gm-f reveal">
+          <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?w=600&q=80&fit=crop" alt="Kuchen" loading="lazy" />
+          <span>Hausgemachter Kuchen</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <span class="wm-section-stamp">© rashid ali · rashid.ali8266@gmail.com · demo only · not for production use · © rashid ali · rashid.ali8266@gmail.com · demo only · not for production use ·</span>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="contact-teal">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-left reveal">
+            <p class="contact-label">— Schau vorbei</p>
+            <h2 class="contact-h2">Boppstraße 7<br /><span>Mainz.</span></h2>
+            <div class="contact-details">
+              <div class="cd-row"><span>📍</span><div><strong>Adresse</strong><p>Boppstraße 7, 55118 Mainz (Neustadt)</p></div></div>
+              <div class="cd-row"><span>📞</span><div><strong>Telefon</strong><p><a href="tel:+4917624663879">017624663879</a></p></div></div>
+              <div class="cd-row"><span>📸</span><div><strong>Instagram</strong><p><a href="https://www.instagram.com/anything_but_coffee/" target="_blank" rel="noopener">@anything_but_coffee</a></p></div></div>
+              <div class="cd-row"><span>🚌</span><div><strong>Anreise</strong><p>Mainz Neustadt, gut erreichbar mit ÖPNV</p></div></div>
+            </div>
+            <a href="https://maps.google.com/?q=anything+but+coffee+Mainz" target="_blank" rel="noopener" class="btn-contact">In Google Maps öffnen ↗</a>
+          </div>
+          <div class="contact-right reveal">
+            <div class="map-wrap">
+              <iframe title="anything but coffee Mainz"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d620!2d8.2599446!3d50.0042809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bd96fb71717927%3A0x3814604f90973f1a!2sanything%20but%20coffee!5e0!3m2!1sde!2sde!4v1700000000000"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <span class="wm-section-stamp">© rashid ali · rashid.ali8266@gmail.com · demo only · not for production use · © rashid ali · rashid.ali8266@gmail.com · demo only · not for production use ·</span>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="logo.png" alt="ABC" class="footer-logo" />
+          <div>
+            <p class="footer-name">anything but coffee</p>
+            <p>Boppstraße 7 · 55118 Mainz</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#about">Über ABC</a>
+          <a href="#menu">Menu</a>
+          <a href="#hours">Öffnungszeiten</a>
+          <a href="#gallery">Galerie</a>
+          <a href="https://www.instagram.com/anything_but_coffee/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <div class="footer-hours">
+          <p><strong>Mi – Sa</strong> · 10:00 – 17:00</p>
+          <p><strong>So</strong> · 10:00 – 14:00</p>
+          <p class="footer-closed">Mo + Di geschlossen</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 anything but coffee · Mainz</p>
+        <p class="footer-tag">Bowls · Bagels · Coffee · Love 🫐</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <div id="wm-overlay" aria-hidden="true"></div>
+</body>
+</html>
